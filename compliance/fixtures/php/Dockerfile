@@ -1,4 +1,4 @@
-FROM php:8.5-fpm
+FROM php:8.6-fpm
 # intl and gd are not in the base image; the app cases use them. PHP 8.5
 # compiles opcache in.
 RUN apt-get update \
